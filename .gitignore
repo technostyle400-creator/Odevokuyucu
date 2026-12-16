@@ -1,0 +1,18 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# İmza anahtarı ve şifresi: ASLA git'e eklemeyin
+keystore/
+keystore.properties
+*.jks
+*.keystore
+# Derleme çıktıları (sunucuda ve GitHub Releases'ta tutulur)
+*.apk
+ekran/
+gizli.properties
+*.zip
